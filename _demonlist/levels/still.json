@@ -8,28 +8,23 @@
     "verification": "https://youtu.be/21-csrWFBvM",
     "records": [
         {
-            "user": "Herobrain",
-            "link": "#",
-            "percent": 100,
-            "mobile": false
+            "user": "Herobrain"
         },
         {
-            "user": "Quantium",
-            "link": "#",
-            "percent": 100,
-            "mobile": false
+            "user": "Quantium"
         },
         {
-            "user": "MacacoChucrut",
-            "link": "#",
-            "percent": 100,
-            "mobile": false
+            "user": "MacacoChucrut"
         },
         {
-      "user": "KindaExpert",
-      "link": "",
-      "percent": 100
-    }
+            "user": "KindaExpert"
+        },
+        {
+            "user": "lolpanda"
+        },
+        {
+            "user": "Hcmaxi"
+        }
     ],
     "tags": [
         "Cube",
