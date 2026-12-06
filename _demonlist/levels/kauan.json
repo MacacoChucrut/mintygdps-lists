@@ -8,68 +8,48 @@
     "verification": "#",
     "records": [
         {
-            "user": "MacacoChucrut",
-            "link": "",
-            "percent": 100
+            "user": "MacacoChucrut"
         },
         {
-            "user": "ZacanaiiUwU",
-            "link": "",
-            "percent": 100
+            "user": "ZacanaiiUwU"
         },
         {
             "user": "Herobrain",
-            "link": "https://www.twitch.tv/herobrain100_/clip/PluckyBitterSpiderAliens-U5bBXTlzRubcVOO1",
-            "percent": 100,
-            "mobile": false
+            "link": "https://www.twitch.tv/herobrain100_/clip/PluckyBitterSpiderAliens-U5bBXTlzRubcVOO1"
         },
         {
-            "user": "Quantium",
-            "link": "#",
-            "percent": 100,
-            "mobile": true
+            "user": "Quantium"
         },
         {
             "user": "Hcmaxi",
-            "link": "https://youtu.be/eqXaax8HLMY",
-            "percent": 100,
-            "mobile": false
+            "link": "https://youtu.be/eqXaax8HLMY"
         },
         {
             "user": "velocity",
-            "link": "https://youtu.be/zOoIyseBEto?si=9j4dUZ-T78osv8Vj",
-            "percent": 100,
-            "mobile": false
+            "link": "https://youtu.be/zOoIyseBEto?si=9j4dUZ-T78osv8Vj"
         },
         {
             "user": "SebbeNV",
-            "link": "https://youtu.be/uD0KISWMKs4",
-            "percent": 100,
-            "mobile": false
+            "link": "https://youtu.be/uD0KISWMKs4"
         },
         {
             "user": "john trustworthy",
-            "link": "https://youtu.be/vcWkvi1NiAM",
-            "percent": 100,
-            "mobile": false
+            "link": "https://youtu.be/vcWkvi1NiAM"
         },
         {
             "user": "astral",
-            "link": "https://youtu.be/28PnIeXwukY",
-            "percent": 100,
-            "mobile": false
+            "link": "https://youtu.be/28PnIeXwukY"
         },
         {
             "user": "saphialis",
-            "link": "https://youtu.be/sTvVSGChhxo",
-            "percent": 100,
-            "mobile": false
+            "link": "https://youtu.be/sTvVSGChhxo"
         },
         {
             "user": "dact",
-            "link": "https://youtu.be/_2bAC-EcwXo",
-            "percent": 100,
-            "mobile": false
+            "link": "https://youtu.be/_2bAC-EcwXo"
+        },
+        {
+            "user": "TDCam",
         }
     ],
     "tags": [
