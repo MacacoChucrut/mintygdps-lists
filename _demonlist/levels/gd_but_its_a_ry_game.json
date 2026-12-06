@@ -5,53 +5,33 @@
         "majin"
     ],
     "verifier": "majin",
-    "verification": "#",
     "records": [
         {
-            "user": "MacacoChucrut",
-            "link": "#",
-            "percent": 100
+            "user": "MacacoChucrut"
         },
         {
-            "user": "Herobrain",
-            "link": "#",
-            "percent": 100,
-            "mobile": false
+            "user": "Herobrain"
         },
         {
-            "user": "velocity",
-            "link": "#",
-            "percent": 100
+            "user": "velocity"
         },
         {
-            "user": "Virek",
-            "link": "#",
-            "percent": 100,
-            "mobile": true
+            "user": "Virek"
         },
         {
-            "user": "saphialis",
-            "link": "#",
-            "percent": 100,
-            "mobile": false
+            "user": "saphialis"
         },
         {
-            "user": "TheeNegativee",
-            "link": "#",
-            "percent": 100,
-            "mobile": false
+            "user": "TheeNegativee"
         },
         {
-            "user": "dact",
-            "link": "#",
-            "percent": 100,
-            "mobile": false
+            "user": "dact"
         },
         {
-            "user": "Quantium",
-            "link": "#",
-            "percent": 100,
-            "mobile": true
+            "user": "Quantium"
+        },
+        {
+            "user": "Hcmaxi"
         }
     ],
     "tags": [
