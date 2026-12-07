@@ -5,24 +5,15 @@
         "Quantium"
     ],
     "verifier": "saphialis",
-    "verification": "",
-    "showcase": "EMPTY",
     "records": [
         {
-            "user": "dact",
-            "link": "",
-            "percent": 100,
-            "mobile": false
+            "user": "dact"
         },
         {
-            "user": "MacacoChucrut",
-            "link": "",
-            "percent": 100
+            "user": "MacacoChucrut"
         },
         {
-            "user": "Herobrain",
-            "link": "",
-            "percent": 100
+            "user": "Herobrain"
         }
     ],
     "tags": [
