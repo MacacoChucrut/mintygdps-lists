@@ -4,15 +4,9 @@
   "creators": [
       "NotSoDevy"
   ],
-  "verifier": "None",
+  "verifier": "Herobrain",
   "initial_placement": "#57",
-  "records": [
-    {
-  "user": "Herobrain",
-  "link": "",
-  "percent": 100
-}
-  ],
+  "records": [],
   "tags": [
     "Timings", "Memory", "Long"
     ]
