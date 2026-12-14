@@ -103,7 +103,7 @@ export default {
                 "A maximum of 2 keybinds are allowed per player.",
                 "If a level specifies an FPS setup, you must follow those parameters. If left blank, any setup is allowed.</a>",
                 "Changing your FPS mid-attempt is not allowed.",
-                "Changing you icons mid-attempt is not allowd."
+                "Changing your icons mid-attempt is not allowed."
             ]
         },
 
