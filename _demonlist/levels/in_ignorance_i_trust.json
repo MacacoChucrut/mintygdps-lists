@@ -9,15 +9,15 @@
     "showcase": "https://youtu.be/uVqzldrKC1g?feature=shared",
     "records": [
         {
-            "user": "MacacoChucrut",
-            "link": "",
-            "percent": 100
+            "user": "MacacoChucrut"
         },
         {
             "user": "Herobrain",
-            "link": "https://youtu.be/ZdUnDt6Vekw",
-            "percent": 100,
-            "mobile": false
+            "link": "https://youtu.be/ZdUnDt6Vekw"
+        },
+        {
+            "user": "Quantium",
+            "link": "https://youtu.be/t0iqGqRE8Ro?si=VuiNmhdHQ8hQNntz"
         }
     ],
     "tags": [
